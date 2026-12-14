@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd" version="3.0.2" name="com.example.CalculatorTest" time="0.03" tests="4" errors="0" skipped="0" failures="0">
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd" version="3.0.2" name="com.example.CalculatorTest" time="0.027" tests="4" errors="0" skipped="0" failures="0">
   <properties>
     <property name="java.specification.version" value="21"/>
     <property name="sun.cpu.isalist" value="amd64"/>
@@ -15,7 +15,7 @@
     <property name="sun.java.launcher" value="SUN_STANDARD"/>
     <property name="user.country" value="US"/>
     <property name="sun.boot.library.path" value="C:\Program Files\eclipse\plugins\org.eclipse.justj.openjdk.hotspot.jre.full.win32.x86_64_21.0.8.v20250724-1412\jre\bin"/>
-    <property name="sun.java.command" value="C:\Users\Student-A\AppData\Local\Temp\surefire15169318982332509341\surefirebooter-20261214151841874_3.jar C:\Users\Student-A\AppData\Local\Temp\surefire15169318982332509341 2026-12-14T15-18-41_007-jvmRun1 surefire-20261214151841874_1tmp surefire_0-20261214151841874_2tmp"/>
+    <property name="sun.java.command" value="C:\Users\Student-A\AppData\Local\Temp\surefire16042563293078097333\surefirebooter-20261214153251927_3.jar C:\Users\Student-A\AppData\Local\Temp\surefire16042563293078097333 2026-12-14T15-32-51_827-jvmRun1 surefire-20261214153251927_1tmp surefire_0-20261214153251927_2tmp"/>
     <property name="jdk.debug" value="release"/>
     <property name="surefire.test.class.path" value="C:\Users\Student-A\eclipse-workspace\Devopscie2\target\test-classes;C:\Users\Student-A\eclipse-workspace\Devopscie2\target\classes;C:\Users\Student-A\.m2\repository\org\junit\jupiter\junit-jupiter\5.11.3\junit-jupiter-5.11.3.jar;C:\Users\Student-A\.m2\repository\org\junit\jupiter\junit-jupiter-api\5.11.3\junit-jupiter-api-5.11.3.jar;C:\Users\Student-A\.m2\repository\org\opentest4j\opentest4j\1.3.0\opentest4j-1.3.0.jar;C:\Users\Student-A\.m2\repository\org\junit\platform\junit-platform-commons\1.11.3\junit-platform-commons-1.11.3.jar;C:\Users\Student-A\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\Student-A\.m2\repository\org\junit\jupiter\junit-jupiter-params\5.11.3\junit-jupiter-params-5.11.3.jar;C:\Users\Student-A\.m2\repository\org\junit\jupiter\junit-jupiter-engine\5.11.3\junit-jupiter-engine-5.11.3.jar;C:\Users\Student-A\.m2\repository\org\junit\platform\junit-platform-engine\1.11.3\junit-platform-engine-1.11.3.jar;"/>
     <property name="sun.cpu.endian" value="little"/>
@@ -26,12 +26,11 @@
     <property name="java.home" value="C:\Program Files\eclipse\plugins\org.eclipse.justj.openjdk.hotspot.jre.full.win32.x86_64_21.0.8.v20250724-1412\jre"/>
     <property name="file.separator" value="\"/>
     <property name="basedir" value="C:\Users\Student-A\eclipse-workspace\Devopscie2"/>
-    <property name="style.color" value="always"/>
     <property name="java.vm.compressedOopsMode" value="Zero based"/>
     <property name="line.separator" value="&#10;"/>
     <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
     <property name="java.specification.name" value="Java Platform API Specification"/>
-    <property name="surefire.real.class.path" value="C:\Users\Student-A\AppData\Local\Temp\surefire15169318982332509341\surefirebooter-20261214151841874_3.jar"/>
+    <property name="surefire.real.class.path" value="C:\Users\Student-A\AppData\Local\Temp\surefire16042563293078097333\surefirebooter-20261214153251927_3.jar"/>
     <property name="user.script" value=""/>
     <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
     <property name="java.runtime.version" value="21.0.8+9-LTS"/>
@@ -60,8 +59,8 @@
     <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
     <property name="java.class.version" value="65.0"/>
   </properties>
-  <testcase name="testAdd" classname="com.example.CalculatorTest" time="0.013"/>
+  <testcase name="testAdd" classname="com.example.CalculatorTest" time="0.011"/>
   <testcase name="testSubtract" classname="com.example.CalculatorTest" time="0.001"/>
-  <testcase name="testDivide" classname="com.example.CalculatorTest" time="0.0"/>
-  <testcase name="testMultiply" classname="com.example.CalculatorTest" time="0.0"/>
+  <testcase name="testDivide" classname="com.example.CalculatorTest" time="0.001"/>
+  <testcase name="testMultiply" classname="com.example.CalculatorTest" time="0.001"/>
 </testsuite>
